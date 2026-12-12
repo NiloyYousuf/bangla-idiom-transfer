@@ -1,0 +1,388 @@
+{
+  "backend": "sentence-transformers",
+  "label_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "label_encoder_requested_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "label_encoder_resolved_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "label_encoder_is_probed": false,
+  "fit_split": "space",
+  "requested_k": 12,
+  "effective_k": 12,
+  "training_records": 4143,
+  "same_taxonomy_for_F_and_L": true,
+  "literal_english_available": 0,
+  "literal_english_missing_or_invalid": 10359,
+  "figurative_non_english_or_missing": 2,
+  "literal_non_english_rejected": 0,
+  "label_availability": {
+    "F": {
+      "probe": {
+        "records": 2590,
+        "available": 2589,
+        "classes": 12
+      },
+      "space": {
+        "records": 4143,
+        "available": 4143,
+        "classes": 12
+      },
+      "test": {
+        "records": 2590,
+        "available": 2589,
+        "classes": 12
+      },
+      "validation": {
+        "records": 1036,
+        "available": 1036,
+        "classes": 12
+      }
+    },
+    "L": {
+      "probe": {
+        "records": 2590,
+        "available": 0,
+        "classes": 0
+      },
+      "space": {
+        "records": 4143,
+        "available": 0,
+        "classes": 0
+      },
+      "test": {
+        "records": 2590,
+        "available": 0,
+        "classes": 0
+      },
+      "validation": {
+        "records": 1036,
+        "available": 0,
+        "classes": 0
+      }
+    },
+    "S": {
+      "probe": {
+        "records": 2590,
+        "available": 2590,
+        "classes": 4
+      },
+      "space": {
+        "records": 4143,
+        "available": 4143,
+        "classes": 4
+      },
+      "test": {
+        "records": 2590,
+        "available": 2590,
+        "classes": 4
+      },
+      "validation": {
+        "records": 1036,
+        "available": 1036,
+        "classes": 4
+      }
+    },
+    "D": {
+      "probe": {
+        "records": 2590,
+        "available": 666,
+        "classes": 323
+      },
+      "space": {
+        "records": 4143,
+        "available": 4143,
+        "classes": 3335
+      },
+      "test": {
+        "records": 2590,
+        "available": 655,
+        "classes": 374
+      },
+      "validation": {
+        "records": 1036,
+        "available": 243,
+        "classes": 175
+      }
+    },
+    "Ft": {
+      "probe": {
+        "records": 2590,
+        "available": 15,
+        "classes": 14
+      },
+      "space": {
+        "records": 4143,
+        "available": 4143,
+        "classes": 4109
+      },
+      "test": {
+        "records": 2590,
+        "available": 18,
+        "classes": 17
+      },
+      "validation": {
+        "records": 1036,
+        "available": 5,
+        "classes": 5
+      }
+    }
+  },
+  "category_semantics": {
+    "S": {
+      "semantics": "canonical_sentiment",
+      "training_classes": 4,
+      "singleton_training_classes": 0,
+      "multilabel_records": 0,
+      "unseen_or_missing_records": 0
+    },
+    "D": {
+      "semantics": "exact_canonical_human_category_set",
+      "training_classes": 3335,
+      "singleton_training_classes": 2977,
+      "multilabel_records": 10359,
+      "unseen_or_missing_records": 4652
+    },
+    "Ft": {
+      "semantics": "exact_canonical_human_category_set",
+      "training_classes": 4109,
+      "singleton_training_classes": 4079,
+      "multilabel_records": 10359,
+      "unseen_or_missing_records": 6178
+    }
+  },
+  "agreement_diagnostics": {
+    "AMI(F,L)": {
+      "n": 0,
+      "value": null
+    },
+    "AMI(F,S)": {
+      "n": 10357,
+      "value": 0.07738185284858277
+    },
+    "AMI(F,D)": {
+      "n": 5707,
+      "value": 0.08268559019502161
+    },
+    "AMI(F,Ft)": {
+      "n": 4181,
+      "value": 0.0037328154004453024
+    }
+  },
+  "F_SPACE_reseed_ARI": [
+    0.5332243946261183,
+    0.44750502218263977,
+    0.4769907642892077
+  ],
+  "cluster_keywords": [
+    {
+      "F": 0,
+      "space_n": 320,
+      "keywords": [
+        "like",
+        "extremely",
+        "stingy",
+        "miserly",
+        "body",
+        "various",
+        "food",
+        "water",
+        "mixture",
+        "clothing"
+      ]
+    },
+    {
+      "F": 1,
+      "space_n": 256,
+      "keywords": [
+        "money",
+        "livelihood",
+        "wealth",
+        "fortune",
+        "s",
+        "means",
+        "prosperity",
+        "food",
+        "debt",
+        "spending"
+      ]
+    },
+    {
+      "F": 2,
+      "space_n": 437,
+      "keywords": [
+        "task",
+        "s",
+        "work",
+        "attention",
+        "responsibility",
+        "pay",
+        "control",
+        "help",
+        "opportunity",
+        "tasks"
+      ]
+    },
+    {
+      "F": 3,
+      "space_n": 404,
+      "keywords": [
+        "s",
+        "words",
+        "flattery",
+        "manner",
+        "face",
+        "make",
+        "beat",
+        "speak",
+        "insult",
+        "respect"
+      ]
+    },
+    {
+      "F": 4,
+      "space_n": 257,
+      "keywords": [
+        "worthless",
+        "trivial",
+        "insignificant",
+        "impossible",
+        "things",
+        "matter",
+        "useless",
+        "good",
+        "task",
+        "easy"
+      ]
+    },
+    {
+      "F": 5,
+      "space_n": 415,
+      "keywords": [
+        "person",
+        "extremely",
+        "arrogance",
+        "woman",
+        "people",
+        "incompetent",
+        "insignificant",
+        "worthless",
+        "sense",
+        "ordinary"
+      ]
+    },
+    {
+      "F": 6,
+      "space_n": 383,
+      "keywords": [
+        "death",
+        "danger",
+        "life",
+        "ruin",
+        "destruction",
+        "enemy",
+        "hardship",
+        "severe",
+        "extreme",
+        "crisis"
+      ]
+    },
+    {
+      "F": 7,
+      "space_n": 335,
+      "keywords": [
+        "restless",
+        "intense",
+        "restlessness",
+        "indicating",
+        "extremely",
+        "feel",
+        "enthusiasm",
+        "state",
+        "word",
+        "sleep"
+      ]
+    },
+    {
+      "F": 8,
+      "space_n": 318,
+      "keywords": [
+        "deceive",
+        "secretly",
+        "cheat",
+        "deception",
+        "s",
+        "trick",
+        "secret",
+        "false",
+        "truth",
+        "hidden"
+      ]
+    },
+    {
+      "F": 9,
+      "space_n": 448,
+      "keywords": [
+        "time",
+        "day",
+        "place",
+        "times",
+        "long",
+        "way",
+        "house",
+        "s",
+        "land",
+        "end"
+      ]
+    },
+    {
+      "F": 10,
+      "space_n": 333,
+      "keywords": [
+        "family",
+        "woman",
+        "child",
+        "beloved",
+        "s",
+        "children",
+        "beautiful",
+        "young",
+        "wife",
+        "lineage"
+      ]
+    },
+    {
+      "F": 11,
+      "space_n": 237,
+      "keywords": [
+        "foolish",
+        "sarcastically",
+        "person",
+        "cunning",
+        "fool",
+        "intelligence",
+        "idiot",
+        "utter",
+        "lacking",
+        "senseless"
+      ]
+    }
+  ],
+  "counterpart_transparency": {
+    "available": 10237,
+    "missing_counterpart_or_gloss": 122,
+    "lower_tertile": 0.23221705832378703,
+    "upper_tertile": 0.41079244812881877,
+    "fitted_on": "space",
+    "transparent": 3346,
+    "opaque": 3429,
+    "interpretation": "covariate for English anchoring: high = paraphrase-like counterpart, low = lexically/semantically distant counterpart (often an English idiom)"
+  },
+  "notes": [
+    "All fitted vocabularies and F clusters use SPACE rows only.",
+    "L is predicted by the fitted F taxonomy; no independent literal clusters are compared.",
+    "No Bangla literal text is sent to the English label constructor.",
+    "D/Ft preserve full human category sets as composite classes; inspect rare-class support before probing.",
+    "AMI and reseed stability do not establish semantic validity; independent annotations are required."
+  ],
+  "removed_for_release": [
+    "vocabularies"
+  ]
+}

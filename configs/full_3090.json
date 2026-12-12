@@ -1,0 +1,233 @@
+{
+  "data": "auto",
+  "out": "outputs/primary",
+  "controls": null,
+  "split_mode": "input_disjoint",
+  "split_fractions": [
+    0.4,
+    0.25,
+    0.1,
+    0.25
+  ],
+  "seeds": [
+    0
+  ],
+  "label_seeds": [
+    0
+  ],
+  "label_backend": "sentence-transformers",
+  "label_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "classes": 12,
+  "models": [
+    {
+      "name": "xlm-roberta-large",
+      "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389"
+    },
+    {
+      "name": "bert-base-multilingual-cased",
+      "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8"
+    },
+    {
+      "name": "setu4993/LaBSE",
+      "revision": "5afa72968dfe068421082cbc30411073b15a6693"
+    },
+    {
+      "name": "google/muril-large-cased",
+      "revision": "ace319f0d17524297957e249aff028b0b7357ab5"
+    },
+    {
+      "name": "csebuetnlp/banglabert",
+      "revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+      "normalization": "csebuetnlp"
+    },
+    {
+      "name": "csebuetnlp/banglishbert",
+      "revision": "88f2777acd65160b2a6c07e5ffef2d232daadf87",
+      "normalization": "csebuetnlp"
+    }
+  ],
+  "conditions": [
+    "bn-fig",
+    "bn-sentence",
+    "bn-idiom",
+    "bn-context",
+    "bn-para",
+    "en-idiom",
+    "en-trans",
+    "en-para"
+  ],
+  "pairs": [
+    [
+      "en-idiom",
+      "bn-fig"
+    ],
+    [
+      "bn-fig",
+      "en-idiom"
+    ],
+    [
+      "en-idiom",
+      "bn-idiom"
+    ],
+    [
+      "bn-idiom",
+      "en-idiom"
+    ],
+    [
+      "en-trans",
+      "bn-fig"
+    ],
+    [
+      "bn-fig",
+      "en-trans"
+    ],
+    [
+      "en-para",
+      "bn-para"
+    ],
+    [
+      "bn-para",
+      "en-para"
+    ],
+    [
+      "en-idiom",
+      "bn-context"
+    ],
+    [
+      "en-idiom",
+      "bn-para"
+    ],
+    [
+      "en-idiom",
+      "bn-sentence"
+    ],
+    [
+      "en-idiom",
+      "bn-lit"
+    ],
+    [
+      "en-idiom",
+      "bn-ctrl"
+    ],
+    [
+      "en-idiom",
+      "bn-rom"
+    ],
+    [
+      "natural-en",
+      "bn-fig"
+    ],
+    [
+      "natural-hi",
+      "bn-fig"
+    ],
+    [
+      "natural-ur",
+      "bn-fig"
+    ],
+    [
+      "natural-kok",
+      "bn-fig"
+    ]
+  ],
+  "concepts": [
+    "F",
+    "S"
+  ],
+  "methods": [
+    "RAND",
+    "PCA",
+    "MLR",
+    "LDA",
+    "CPCA",
+    "COV",
+    "LEACE"
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    11
+  ],
+  "pca_dim": null,
+  "layer_step": 3,
+  "layers": null,
+  "max_length": 128,
+  "batch_size": 8,
+  "device": "cuda",
+  "precision": "auto",
+  "bootstrap": 1000,
+  "null_draws": 1999,
+  "min_den": 0.02,
+  "min_group": 20,
+  "probe_Cs": [
+    1.0
+  ],
+  "open_class_N": [
+    50,
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200
+  ],
+  "open_class_reps": 3,
+  "inference_method": "MLR",
+  "robustness": true,
+  "studies": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "robustness"
+  ],
+  "label_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "cpu_threads": 2,
+  "resume": true,
+  "progress": true,
+  "diagnostic_null_draws": 19,
+  "inference_groups": [
+    "all"
+  ],
+  "primary_test_groups": [
+    "all"
+  ],
+  "primary_test_pairs": [
+    [
+      "en-idiom",
+      "bn-fig"
+    ]
+  ],
+  "primary_test_concepts": [
+    "F",
+    "S"
+  ],
+  "permutation_unit": "component",
+  "min_permutation_movable_fraction": 0.5,
+  "estimator_ridge": 0.0,
+  "estimator_C": 1.0,
+  "probe_backend": "torch",
+  "probe_device": "cuda",
+  "probe_max_iter": 3000,
+  "probe_batch_compact": 512,
+  "probe_batch_ambient": 32,
+  "estimator_batch": 32,
+  "mlr_variant": "reference",
+  "grid_rand_draws": 5,
+  "perm_null_draws": null,
+  "open_class_methods": [
+    "MLR",
+    "LEACE",
+    "RAND",
+    "PCA"
+  ],
+  "open_class_conditions": [
+    "bn-fig",
+    "bn-idiom",
+    "en-idiom"
+  ],
+  "open_class_ridge": "ledoit_wolf"
+}

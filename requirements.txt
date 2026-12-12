@@ -1,0 +1,17 @@
+# Versions used for the paper (Python 3.10, CUDA 12.4)
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+statsmodels==0.14.6
+torch==2.6.0
+transformers==4.57.6
+sentence-transformers==3.4.1
+accelerate==1.15.0
+sentencepiece>=0.2,<1
+protobuf>=4
+kagglehub>=0.3,<1
+tqdm>=4.66,<5
+threadpoolctl>=3,<4
+# Text normaliser required by BanglaBERT and BanglishBERT
+git+https://github.com/csebuetnlp/normalizer.git@d405944dde5ceeacb7c2fd3245ae2a9dea5f35c9
